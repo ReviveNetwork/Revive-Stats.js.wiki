@@ -1,7 +1,6 @@
 # BF2
 ## Sample Output
-```JSON
-{
+`{
     "pid": "1111542",
     "kits": {
         "0": {
@@ -706,8 +705,7 @@
 }`
 # BF2142
 ## Sample Output
-```JSON
-{
+`{
     "11": "11",
     "pid": "1908093",
     "kits": {
