@@ -1,6 +1,7 @@
 # BF2
 ## Sample Output
-`{
+```javascript
+{
     "pid": "1111542",
     "kits": {
         "0": {
@@ -702,10 +703,11 @@
             "unlockID": "555"
         }
     ]
-}`
+}```
 # BF2142
 ## Sample Output
-`{
+```javascript
+{
     "11": "11",
     "pid": "1908093",
     "kits": {
@@ -1772,4 +1774,4 @@
             "first": "0"
         }
     ]
-}`
+}```
