@@ -1,5 +1,5 @@
 # Welcome to the Revive-Stats.js wiki!
-# Here are a list of functions the Stats API gives
+## Here are a list of functions the Stats API gives
 ## Games
 BF2 and Bf2142
 ## Functions
